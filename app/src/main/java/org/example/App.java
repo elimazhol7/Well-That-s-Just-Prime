@@ -2,6 +2,10 @@ package org.example;
 
 public class App {
   public static void main(String[] args) {
-    // Test your Factorizer class using a driver program here!
+    Factorizer factorizer = new Factorizer();
+    int[] testNumbers = {0, 1, 9, 10, 17, 24, 35, 100};
+    for (int n : testNumbers) {
+      System.out.println("Prime factors of " + n + ": " + factorizer.primeFactors(n));
+    }
   }
 }
